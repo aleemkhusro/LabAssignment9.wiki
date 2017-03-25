@@ -5,3 +5,22 @@ I am using the CIFA-10 dataset. It’s great because it is used by many research
 
 ## Tensorboard Graph for inference operation:
 ![im1](https://github.com/aleemkhusro/LabAssignment9/blob/master/Documentation/im1.png)
+
+## Loss:
+![im2](https://github.com/aleemkhusro/LabAssignment9/blob/master/Documentation/im2.png)
+
+## Learning Rate:
+![im3](https://github.com/aleemkhusro/LabAssignment9/blob/master/Documentation/im3.png)
+
+## Accuracy:
+![im4](https://github.com/aleemkhusro/LabAssignment9/blob/master/Documentation/im4.png)
+
+## Question2: 
+
+![cap1](https://github.com/aleemkhusro/LabAssignment9/blob/master/Documentation/Capture.PNG)
+
+![cap2](https://github.com/aleemkhusro/LabAssignment9/blob/master/Documentation/Capture2.PNG)
+
+
+
+
